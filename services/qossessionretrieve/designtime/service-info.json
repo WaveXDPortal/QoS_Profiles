@@ -1,0 +1,8 @@
+{
+  "id" : "qossessionretrieve",
+  "type" : "JavaService",
+  "packageNames" : [ "com.wavemaker.qosprofiles.qossessionretrieve" ],
+  "serviceClassNames" : [ "com.wavemaker.qosprofiles.qossessionretrieve.QoSSessionretrieve" ],
+  "title" : "qossessionretrieve",
+  "mockEnabled" : false
+}
